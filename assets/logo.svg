@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Plus Max Duty Free">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="100" cy="100" r="100"/>
+    </clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="100" fill="#A50034"/>
+  <g clip-path="url(#circle-clip)" opacity="0.22">
+    <ellipse cx="100" cy="105" rx="78" ry="48" fill="#E8A0B0"/>
+    <ellipse cx="55" cy="88" rx="22" ry="30" fill="#E8A0B0"/>
+    <ellipse cx="145" cy="92" rx="18" ry="26" fill="#E8A0B0"/>
+    <ellipse cx="118" cy="72" rx="14" ry="18" fill="#E8A0B0"/>
+    <ellipse cx="72" cy="118" rx="16" ry="22" fill="#E8A0B0"/>
+    <ellipse cx="132" cy="125" rx="12" ry="16" fill="#E8A0B0"/>
+  </g>
+  <path d="M 28 42 A 72 72 0 0 1 28 158" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.85"/>
+  <text x="100" y="82" text-anchor="middle" fill="#ffffff" font-family="'Varela Round', 'Arial Rounded MT Bold', sans-serif" font-size="28" font-weight="700" letter-spacing="1">PLUS</text>
+  <text x="100" y="118" text-anchor="middle" fill="#ffffff" font-family="'Varela Round', 'Arial Rounded MT Bold', sans-serif" font-size="28" font-weight="700" letter-spacing="1">MAX</text>
+  <text x="100" y="148" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" letter-spacing="3">DUTY FREE</text>
+</svg>
